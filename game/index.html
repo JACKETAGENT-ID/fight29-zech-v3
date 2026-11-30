@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberforge Clash — a two-player fighting game</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%23ff6a2a'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1c0a06; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; background: #1c0a06; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Emberforge Clash: a two-player fighting game. Player 1 uses A D to move, W to jump, S to block, F jab, G heavy, H special, T super. Player 2 uses the arrow keys, comma jab, period heavy, slash special."></canvas>
+<p id="status" role="status" aria-live="polite">Emberforge Clash — four fighters, two arenas, best of three rounds.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
